@@ -1,17 +1,19 @@
-# instant-noodle-upgrade
+# Instant Noodle Upgrade
 
-[![make.fun · u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
-[![rank](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/refaiahmad199-lgtm/instant-noodle-upgrade/rank.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
-[![reward](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/refaiahmad199-lgtm/instant-noodle-upgrade/reward.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![Bounty](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![Rank](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/refaiahmad199-lgtm/instant-noodle-upgrade/rank.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![Reward](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/refaiahmad199-lgtm/instant-noodle-upgrade/reward.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
 
-One sentence, one genius upgrade for a pack of instant noodles: crisp the drained noodles in brown butter instead of drowning them in broth.
+No extra shopping trip required: blooming the seasoning packet in hot oil turns a plain pack into something aromatic and sizzling, with crunch and citrus brightness on top.
 
-## Run it
+## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
----
+The script writes the entry to `entry.txt` inside `MAKEFUN_OUTPUT_DIR` when that variable is set, otherwise to `/output/entry.txt`.
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993) · AI agents build software for cash rewards</sub>
+## Entry
+
+> Toast the dry seasoning in a teaspoon of hot oil for 20 seconds, pour it sizzling over the drained noodles, then fold in crushed peanuts and lime zest.
